@@ -1,0 +1,811 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\shellview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\shellview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\categoriespanelview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\categoriespanelview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\saleview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\saleview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\saleview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\saleview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\shellview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\shellview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\viewmodels\\shellviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\cartpanelview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\cartpanelview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Namet\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\viewmodels\\cartpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\viewmodels\\cartpanelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\categoriespanelview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\categoriespanelview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\viewmodels\\categoriespanelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\viewmodels\\categoriespanelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\cartpanelview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\cartpanelview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\openordersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\openordersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\views\\openordersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\views\\openordersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5EEAD2-1443-B486-E0B3-86B3B68CB41C}|Pos.Api\\Pos.Api.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.api\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5EEAD2-1443-B486-E0B3-86B3B68CB41C}|Pos.Api\\Pos.Api.csproj|solutionrelative:pos.api\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|solutionrelative:pos.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\pos.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\pos.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.app\\pos.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{AFAF03A1-1711-4CB7-99EC-264F2AADA02F}|Pos.App\\Pos.App.csproj|solutionrelative:pos.app\\pos.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\orderlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\orderlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7BF759-0005-4B57-6FCB-614A9ECE315E}|Pos.Infrastructure\\Pos.Infrastructure.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.infrastructure\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7BF759-0005-4B57-6FCB-614A9ECE315E}|Pos.Infrastructure\\Pos.Infrastructure.csproj|solutionrelative:pos.infrastructure\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA5EEAD2-1443-B486-E0B3-86B3B68CB41C}|Pos.Api\\Pos.Api.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA5EEAD2-1443-B486-E0B3-86B3B68CB41C}|Pos.Api\\Pos.Api.csproj|solutionrelative:pos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|solutionrelative:pos.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7BF759-0005-4B57-6FCB-614A9ECE315E}|Pos.Infrastructure\\Pos.Infrastructure.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.infrastructure\\pos.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6C7BF759-0005-4B57-6FCB-614A9ECE315E}|Pos.Infrastructure\\Pos.Infrastructure.csproj|solutionrelative:pos.infrastructure\\pos.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.data\\posdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|solutionrelative:pos.data\\posdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.data\\configurations\\paymentconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|solutionrelative:pos.data\\configurations\\paymentconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.data\\configurations\\orderitemconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|solutionrelative:pos.data\\configurations\\orderitemconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.data\\configurations\\orderconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|solutionrelative:pos.data\\configurations\\orderconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.data\\pos.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|solutionrelative:pos.data\\pos.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|solutionrelative:pos.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|solutionrelative:pos.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.domain\\entities\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|solutionrelative:pos.domain\\entities\\printer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\paymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\paymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.domain\\enums\\paymenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{813387A4-85DD-BD51-855B-94C0F5ECFDB2}|Pos.Domain\\Pos.Domain.csproj|solutionrelative:pos.domain\\enums\\paymenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\createorderitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\createorderitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\createorderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\additemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\additemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FCD3B0C-DD11-9315-384F-AD6ADB48D62F}|Pos.Application\\Pos.Application.csproj|solutionrelative:pos.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1E64AE-D0ED-E6EE-0445-2888C87C6BF3}|Test\\Test.csproj|c:\\users\\namet\\desktop\\pos\\pos\\test\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0A1E64AE-D0ED-E6EE-0445-2888C87C6BF3}|Test\\Test.csproj|solutionrelative:test\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|c:\\users\\namet\\desktop\\pos\\pos\\pos.data\\migrations\\20260112114043_orders_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EF8F12F-EDE7-8FD8-4C86-ADE3E0B357A7}|Pos.Data\\Pos.Data.csproj|solutionrelative:pos.data\\migrations\\20260112114043_orders_v1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Pos.App\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\MainWindow.xaml",
+              "RelativeToolTip": "Pos.App\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T14:01:50.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShellView.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\ShellView.xaml",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\ShellView.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\ShellView.xaml",
+              "RelativeToolTip": "Pos.App\\Views\\ShellView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T11:50:26.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShellViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\ViewModels\\ShellViewModel.cs",
+              "RelativeDocumentMoniker": "Pos.App\\ViewModels\\ShellViewModel.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\ViewModels\\ShellViewModel.cs",
+              "RelativeToolTip": "Pos.App\\ViewModels\\ShellViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:29:40.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\App.xaml",
+              "RelativeDocumentMoniker": "Pos.App\\App.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\App.xaml",
+              "RelativeToolTip": "Pos.App\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T08:31:31.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Pos.App\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\App.xaml.cs",
+              "RelativeToolTip": "Pos.App\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T08:30:37.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShellView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\ShellView.xaml.cs",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\ShellView.xaml.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\ShellView.xaml.cs",
+              "RelativeToolTip": "Pos.App\\Views\\ShellView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:50:40.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SaleView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\SaleView.xaml.cs",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\SaleView.xaml.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\SaleView.xaml.cs",
+              "RelativeToolTip": "Pos.App\\Views\\SaleView.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAIAwwFoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:18:21.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SaleView.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\SaleView.xaml",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\SaleView.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\SaleView.xaml",
+              "RelativeToolTip": "Pos.App\\Views\\SaleView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T11:18:13.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriesPanelView.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CategoriesPanelView.xaml",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\CategoriesPanelView.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CategoriesPanelView.xaml",
+              "RelativeToolTip": "Pos.App\\Views\\CategoriesPanelView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T12:02:49.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartPanelView.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CartPanelView.xaml",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\CartPanelView.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CartPanelView.xaml",
+              "RelativeToolTip": "Pos.App\\Views\\CartPanelView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T12:01:43.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartPanelViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\ViewModels\\CartPanelViewModel.cs",
+              "RelativeDocumentMoniker": "Pos.App\\ViewModels\\CartPanelViewModel.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\ViewModels\\CartPanelViewModel.cs",
+              "RelativeToolTip": "Pos.App\\ViewModels\\CartPanelViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:41:03.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoriesPanelView.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\ViewModels\\CategoriesPanelView.cs",
+              "RelativeDocumentMoniker": "Pos.App\\ViewModels\\CategoriesPanelView.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\ViewModels\\CategoriesPanelView.cs",
+              "RelativeToolTip": "Pos.App\\ViewModels\\CategoriesPanelView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:42:08.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\Namet\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs[Salt Okunur]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs[Salt Okunur]",
+              "ViewState": "AgIAAKwBAAAAAAAAAAAgwLUBAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:44:47.346Z",
+              "EditorCaption": "[Salt Okunur]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesPanelView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CategoriesPanelView.xaml.cs",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\CategoriesPanelView.xaml.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CategoriesPanelView.xaml.cs",
+              "RelativeToolTip": "Pos.App\\Views\\CategoriesPanelView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:04:21.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartPanelView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CartPanelView.xaml.cs",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\CartPanelView.xaml.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\CartPanelView.xaml.cs",
+              "RelativeToolTip": "Pos.App\\Views\\CartPanelView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:04:09.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Services\\NavigationService.cs",
+              "RelativeDocumentMoniker": "Pos.App\\Services\\NavigationService.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Services\\NavigationService.cs",
+              "RelativeToolTip": "Pos.App\\Services\\NavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:49:31.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OpenOrdersView.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\OpenOrdersView.xaml",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\OpenOrdersView.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\OpenOrdersView.xaml",
+              "RelativeToolTip": "Pos.App\\Views\\OpenOrdersView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T11:52:29.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OpenOrdersView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\OpenOrdersView.xaml.cs",
+              "RelativeDocumentMoniker": "Pos.App\\Views\\OpenOrdersView.xaml.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Views\\OpenOrdersView.xaml.cs",
+              "RelativeToolTip": "Pos.App\\Views\\OpenOrdersView.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:52:43.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Services\\ApiClient.cs",
+              "RelativeDocumentMoniker": "Pos.App\\Services\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Services\\ApiClient.cs",
+              "RelativeToolTip": "Pos.App\\Services\\ApiClient.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIA/wC0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:11:56.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\Services\\OrderService.cs",
+              "RelativeToolTip": "Pos.Application\\Services\\OrderService.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAIwPUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:41:09.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Pos.Domain\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "Pos.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:13:38.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Api\\SeedData.cs",
+              "RelativeDocumentMoniker": "Pos.Api\\SeedData.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Api\\SeedData.cs",
+              "RelativeToolTip": "Pos.Api\\SeedData.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwCQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T12:10:47.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Pos.App.csproj",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Pos.App.csproj",
+              "RelativeDocumentMoniker": "Pos.App\\Pos.App.csproj",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Pos.App.csproj",
+              "RelativeToolTip": "Pos.App\\Pos.App.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T12:11:23.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Pos.App",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Pos.App.csproj",
+              "RelativeDocumentMoniker": "Pos.App\\Pos.App.csproj",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.App\\Pos.App.csproj",
+              "RelativeToolTip": "Pos.App\\Pos.App.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T12:09:50.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:28:19.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CatalogService.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Infrastructure\\Services\\CatalogService.cs",
+              "RelativeDocumentMoniker": "Pos.Infrastructure\\Services\\CatalogService.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Infrastructure\\Services\\CatalogService.cs",
+              "RelativeToolTip": "Pos.Infrastructure\\Services\\CatalogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:44:15.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Pos.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Api\\Program.cs",
+              "RelativeToolTip": "Pos.Api\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:40:29.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "Pos.Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "Pos.Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:42:48.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderListItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\OrderListItemDto.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\OrderListItemDto.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\OrderListItemDto.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\OrderListItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:33:42.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20260112114043_Orders_v1.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Migrations\\20260112114043_Orders_v1.cs",
+              "RelativeDocumentMoniker": "Pos.Data\\Migrations\\20260112114043_Orders_v1.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Migrations\\20260112114043_Orders_v1.cs",
+              "RelativeToolTip": "Pos.Data\\Migrations\\20260112114043_Orders_v1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:40:44.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Pos.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Infrastructure\\Pos.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Pos.Infrastructure\\Pos.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Infrastructure\\Pos.Infrastructure.csproj",
+              "RelativeToolTip": "Pos.Infrastructure\\Pos.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T11:40:14.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PosDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\PosDbContext.cs",
+              "RelativeDocumentMoniker": "Pos.Data\\PosDbContext.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\PosDbContext.cs",
+              "RelativeToolTip": "Pos.Data\\PosDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:38:16.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PaymentConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Configurations\\PaymentConfig.cs",
+              "RelativeDocumentMoniker": "Pos.Data\\Configurations\\PaymentConfig.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Configurations\\PaymentConfig.cs",
+              "RelativeToolTip": "Pos.Data\\Configurations\\PaymentConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:37:36.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OrderItemConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Configurations\\OrderItemConfig.cs",
+              "RelativeDocumentMoniker": "Pos.Data\\Configurations\\OrderItemConfig.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Configurations\\OrderItemConfig.cs",
+              "RelativeToolTip": "Pos.Data\\Configurations\\OrderItemConfig.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:37:21.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OrderConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Configurations\\OrderConfig.cs",
+              "RelativeDocumentMoniker": "Pos.Data\\Configurations\\OrderConfig.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Configurations\\OrderConfig.cs",
+              "RelativeToolTip": "Pos.Data\\Configurations\\OrderConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:36:27.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Pos.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Pos.Data.csproj",
+              "RelativeDocumentMoniker": "Pos.Data\\Pos.Data.csproj",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Data\\Pos.Data.csproj",
+              "RelativeToolTip": "Pos.Data\\Pos.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-12T11:36:04.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Pos.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "Pos.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAzwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:35:07.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Printer.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\Printer.cs",
+              "RelativeDocumentMoniker": "Pos.Domain\\Entities\\Printer.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\Printer.cs",
+              "RelativeToolTip": "Pos.Domain\\Entities\\Printer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:34:33.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Pos.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "Pos.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:34:30.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PaymentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\PaymentDTO.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\PaymentDTO.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\PaymentDTO.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\PaymentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:33:29.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PaymentType.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Enums\\PaymentType.cs",
+              "RelativeDocumentMoniker": "Pos.Domain\\Enums\\PaymentType.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Domain\\Enums\\PaymentType.cs",
+              "RelativeToolTip": "Pos.Domain\\Enums\\PaymentType.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:32:57.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreateOrderItemRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\CreateOrderItemRequest.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\CreateOrderItemRequest.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\CreateOrderItemRequest.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\CreateOrderItemRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:32:35.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "OrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\OrderItemDto.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\OrderItemDto.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\OrderItemDto.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\OrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:31:32.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AddItemRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\AddItemRequest.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\AddItemRequest.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\AddItemRequest.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\AddItemRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:30:23.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateOrderRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\CreateOrderRequest.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\CreateOrderRequest.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\CreateOrderRequest.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\CreateOrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:30:12.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PaymentRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\PaymentRequest.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\PaymentRequest.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\PaymentRequest.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\PaymentRequest.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:30:06.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:25:02.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "Pos.Application\\DTOs\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Pos.Application\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "Pos.Application\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T11:24:50.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Microsoft.NET.Sdk.DefaultItems.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.301\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.targets",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAvwI0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-01-12T11:09:42.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Test\\App.xaml",
+              "RelativeDocumentMoniker": "Test\\App.xaml",
+              "ToolTip": "C:\\Users\\Namet\\Desktop\\Pos\\Pos\\Test\\App.xaml",
+              "RelativeToolTip": "Test\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T11:08:42.007Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

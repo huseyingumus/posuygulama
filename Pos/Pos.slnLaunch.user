@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "Pos.App\\Pos.App.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Pos.Api\\Pos.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
